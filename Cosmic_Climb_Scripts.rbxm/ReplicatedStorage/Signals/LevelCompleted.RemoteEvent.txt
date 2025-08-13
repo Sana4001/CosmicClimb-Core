@@ -1,0 +1,2 @@
+This is a placeholder for a RemoteEvent.
+Create a RemoteEvent in Roblox Studio with this name in ReplicatedStorage/Signals.
